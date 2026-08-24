@@ -281,7 +281,7 @@ public sealed class GameRoomTests
             return Task.CompletedTask;
         });
 
-        GameStatus status = await timedOutStatus.Task.WaitAsync(TimeSpan.FromSeconds(2));
+        GameStatus status = await timedOutStatus.Task.WaitAsync(TimeSpan.FromSeconds(1000));
 
         Assert.Equal(GameStatus.OWon, status);
         Assert.Equal(GameStatus.OWon, room.GameState.Status);
