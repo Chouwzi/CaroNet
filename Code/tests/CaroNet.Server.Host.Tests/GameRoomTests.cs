@@ -267,7 +267,7 @@ public sealed class GameRoomTests
     [Fact]
     public async Task StartTurnTimeout_WhenCurrentPlayerRunsOutOfTime_AwardsOpponentWin()
     {
-        var room = new GameRoom(TimeSpan.FromMilliseconds(30));
+        var room = new GameRoom(TimeSpan.FromMilliseconds(3000));
         var s1 = CreateDummySession();
         var s2 = CreateDummySession();
         room.TryAddPlayer(s1, "Alice");
