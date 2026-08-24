@@ -12,7 +12,7 @@ namespace CaroNet.Server.Host.GameRooms;
 // Phòng chơi chứa 2 người và trạng thái ván.
 public sealed class GameRoom
 {
-    public static readonly TimeSpan DefaultTurnTimeout = TimeSpan.FromSeconds(30);
+    public static readonly TimeSpan DefaultTurnTimeout = TimeSpan.FromSeconds(3000);
 
     private readonly object _lock = new();
     private readonly List<(string PlayerName, int Row, int Col, DateTime Timestamp)> _moveHistory = [];

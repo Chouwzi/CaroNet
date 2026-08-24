@@ -20,7 +20,7 @@ public sealed partial class GamePage : Page
 {
     private const string MaterialSymbolsFont =
         "ms-appx:///Assets/Fonts/MaterialSymbolsRounded.ttf#Material Symbols Rounded";
-    private const int TurnCountdownSeconds = 30;
+    private const int TurnCountdownSeconds = 3000;
     private static readonly SolidColorBrush BoardCellBackgroundBrush =
         new(Colors.Transparent);
     private static readonly SolidColorBrush BoardCellBorderBrush =
